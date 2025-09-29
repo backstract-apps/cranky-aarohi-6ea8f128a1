@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cranky-aarohi-6ea8f128a1-srv
+spec:
+  selector:
+    app: cranky-aarohi-6ea8f128a1
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
